@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>M324 12e - Generate HTML from Markdown</title>
+</head>
+<body>
+<h1 id="m324-12e---generate-html-from-markdown" tabindex="-1">M324 12e - Generate HTML from Markdown</h1>
+<p>Group: Mattia, Enes, Jon</p>
+<hr>
+<div class="table-of-contents"><ul><li><a href="#what-it-does">What it does</a></li><li><a href="#trigger">Trigger</a></li><li><a href="#steps">Steps</a></li><li><a href="#demo">Demo</a></li></ul></div>
+<hr>
+<h2 id="what-it-does" tabindex="-1">What it does</h2>
+<p>A GitHub Actions workflow converts this <code>README.md</code> into <code>README.html</code>
+and commits the generated file back to the repository.</p>
+<h2 id="trigger" tabindex="-1">Trigger</h2>
+<p>The workflow runs on every push to <code>main</code> that changes <code>README.md</code>.
+It can also be started manually (<code>workflow_dispatch</code>).</p>
+<h2 id="steps" tabindex="-1">Steps</h2>
+<ol>
+<li>Check out the repository</li>
+<li>Install Node.js and the dependencies (<code>npm ci</code>)</li>
+<li>Run <code>node convert.js</code> (our exam solution with <code>markdown-it</code>)</li>
+<li>Commit <code>README.html</code> if it changed</li>
+</ol>
+<h2 id="demo" tabindex="-1">Demo</h2>
+<p>Edit this file, push it, and look at the new commit
+<code>Update README.html</code> by <code>github-actions[bot]</code>.</p>
+</body>
+</html>

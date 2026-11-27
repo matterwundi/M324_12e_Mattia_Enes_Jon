@@ -1,0 +1,15 @@
+{
+  "name": "m324-12e-md-to-html",
+  "version": "1.0.0",
+  "description": "Generate README.html from README.md",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node convert.js"
+  },
+  "dependencies": {
+    "markdown-it": "^15.0.3",
+    "markdown-it-anchor": "^10.0.0",
+    "markdown-it-table-of-contents": "^1.2.0"
+  }
+}
