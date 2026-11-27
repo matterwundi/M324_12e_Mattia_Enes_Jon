@@ -29,3 +29,5 @@ It can also be started manually (`workflow_dispatch`).
 
 Edit this file, push it, and look at the new commit
 `Update README.html` by `github-actions[bot]`.
+
+Test: this line was added to trigger the workflow.
