@@ -11,7 +11,7 @@ Group: Mattia, Enes, Jon
 ## What it does
 
 A GitHub Actions workflow converts this `README.md` into `README.html`
-and commits the generated file back to the repository.
+and commits the generated file back to the repository!
 
 ## Trigger
 
